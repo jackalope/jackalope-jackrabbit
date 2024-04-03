@@ -4,8 +4,8 @@ Changelog
 Version 2
 =========
 
-2.0.0 (unreleased)
-------------------
+2.0.0
+-----
 
 * Added static typing whereever possible. This should not change anything, but the added strictness
   might trigger errors where it was more tolerant for incorrect types before.
