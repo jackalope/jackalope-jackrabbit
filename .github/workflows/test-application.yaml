@@ -27,18 +27,18 @@ jobs:
 
         steps:
             - name: Checkout project
-              uses: actions/checkout@v3
+              uses: actions/checkout@v7
 
             - name: Cache Jackrabbit
               id: cache-jackrabbit
-              uses: actions/cache@v3
+              uses: actions/cache@v6
               with:
                 path: bin/jackrabbit-standalone-*
                 key: jackrabbit
 
             # default java installation not able to run newer versions of jackrabbit
             - name: Install and configure Java
-              uses: actions/setup-java@v3
+              uses: actions/setup-java@v6
               with:
                   distribution: temurin
                   java-version: '8'
@@ -50,7 +50,7 @@ jobs:
                   tools: 'composer:v2'
 
             - name: Install dependencies with Composer
-              uses: ramsey/composer-install@v2
+              uses: ramsey/composer-install@v4
               with:
                   dependency-versions: ${{ matrix.dependencies }}
                   composer-options: --prefer-dist
