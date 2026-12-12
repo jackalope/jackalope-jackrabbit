@@ -219,7 +219,7 @@ EOF;
         $eventWithInfo = $events[0];
 
         $this->assertInstanceOf(Event::class, $eventWithInfo);
-        /** @var $eventWithInfo Event */
+        /** @var Event $eventWithInfo */
         $eventInfo = $eventWithInfo->getInfo();
         $this->assertEquals($this->expectedEventWithInfo->getInfo(), $eventInfo);
 
@@ -348,7 +348,7 @@ class TestBuffer extends EventBuffer
         EventFilter $filter,
         Client $transport,
         NodeTypeManagerInterface $nodeTypeManager,
-        $workspaceRootUri
+        $workspaceRootUri,
     ) {
         $this->creationMillis = time() * 1000;
         $this->factory = $factory;

@@ -33,7 +33,7 @@ class QueryObjectModelFactory extends BaseQueryObjectModelFactory
         ?ConstraintInterface $constraint = null,
         array $orderings = [],
         array $columns = [],
-        $simpleQuery = false
+        $simpleQuery = false,
     ): QueryObjectModelInterface {
         $className = $this->isSimple($source, $constraint)
             ? 'Query\QOM\QueryObjectModelSql1' : 'Query\QOM\QueryObjectModel';

@@ -62,7 +62,7 @@ class EventBuffer implements \Iterator
         Client $transport,
         NodeTypeManagerInterface $ntm,
         string $workspaceRootUri,
-        array $rawData
+        array $rawData,
     ) {
         $this->creationMillis = time() * 1000; // do this first
         $this->factory = $factory;

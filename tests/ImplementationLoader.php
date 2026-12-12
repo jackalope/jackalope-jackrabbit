@@ -129,7 +129,7 @@ class ImplementationLoader extends AbstractLoader
 
     public function getSessionWithLastModified()
     {
-        /** @var $session Session */
+        /** @var Session $session */
         $session = $this->getSession();
         $session->setSessionOption(Session::OPTION_AUTO_LASTMODIFIED, true);
 

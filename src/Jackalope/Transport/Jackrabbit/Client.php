@@ -1192,7 +1192,7 @@ class Client extends BaseTransport implements JackrabbitClientInterface
     {
         $this->updateLastModified($node);
         foreach ($node->getProperties() as $property) {
-            /** @var $property Property */
+            /** @var Property $property */
             if ($property->isModified() || $property->isNew()) {
                 $this->storeProperty($property);
             }
